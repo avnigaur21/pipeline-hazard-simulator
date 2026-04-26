@@ -1,0 +1,105 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", system-ui, sans-serif;
+  
+  --color-slate-50: #f8fafc;
+  --color-slate-100: #f1f5f9;
+  --color-slate-200: #e2e8f0;
+  --color-slate-300: #cbd5e1;
+  --color-slate-400: #94a3b8;
+  --color-slate-500: #64748b;
+  --color-slate-600: #475569;
+  --color-slate-700: #334155;
+  --color-slate-800: #1e293b;
+  --color-slate-900: #0f172a;
+}
+
+:root {
+  /* Pastel surfaces */
+  --surface-0: #f5f0ff;
+  --surface-1: #ffffff;
+  --surface-2: #faf8ff;
+  --surface-3: #f0ecf9;
+  --surface-4: #e8e3f3;
+
+  /* Soft pastel accents */
+  --accent-1: #a78bfa;
+  --accent-2: #c4b5fd;
+  --accent-3: #ddd6fe;
+  --accent-4: #e9b8f6;
+
+  /* Stage Colors — soft pastels */
+  --stage-if: #7dd3fc;
+  --stage-if-bg: #e0f2fe;
+  --stage-id: #86efac;
+  --stage-id-bg: #dcfce7;
+  --stage-ex: #fcd34d;
+  --stage-ex-bg: #fef9c3;
+  --stage-mem: #d8b4fe;
+  --stage-mem-bg: #f3e8ff;
+  --stage-wb: #a5b4fc;
+  --stage-wb-bg: #e0e7ff;
+  --stage-memwb: #c4b5fd;
+  --stage-memwb-bg: #ede9fe;
+  --stage-stall: #fda4af;
+  --stage-stall-bg: #ffe4e6;
+
+  /* Borders */
+  --border-subtle: rgba(148, 130, 200, 0.08);
+  --border-default: rgba(148, 130, 200, 0.15);
+  --border-strong: rgba(148, 130, 200, 0.25);
+
+  /* Text */
+  --text-primary: #1e1b4b;
+  --text-secondary: #6b7280;
+  --text-muted: #9ca3af;
+}
+
+body {
+  background-color: var(--surface-0);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(167, 139, 250, 0.2);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(167, 139, 250, 0.35);
+}
+
+/* Forwarding arrow animation */
+@keyframes dash {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes glow-pulse {
+  0%, 100% { opacity: 0.6; }
+  50% { opacity: 1; }
+}
+
+@keyframes slide-up {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Custom selection color */
+::selection {
+  background: rgba(196, 181, 253, 0.4);
+  color: #1e1b4b;
+}
